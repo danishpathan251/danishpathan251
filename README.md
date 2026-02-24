@@ -80,8 +80,8 @@ I specialize in building high-performance GIS-enabled web applications using mod
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: (Add your LinkedIn URL)
-- 📧 Email: (Add your email)
+- 💼 LinkedIn: (https://www.linkedin.com/in/danish-khan-66846a25b/)
+- 📧 Email: khdanish.945@gmail.com
 
 ---
 
