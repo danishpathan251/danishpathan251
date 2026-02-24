@@ -1,16 +1,88 @@
-## Hi there 👋
+# 👋 Hi, I'm Danish Pathan
 
-<!--
-**danishpathan251/danishpathan251** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Full-Stack Developer | GIS Specialist | Government Project Contributor  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+I am a Full-Stack Developer working on a government infrastructure project (UGVCL), developing web applications to track and manage electrical line networks and assets such as:
+
+- Transformers
+- Switches
+- Gentries
+- HT / LT Line Networks
+- Substations
+
+I specialize in building high-performance GIS-enabled web applications using modern technologies.
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Frontend
+- React.js
+- Material UI
+- Leaflet (React Leaflet)
+- AJAX / REST API Integration
+
+### ⚙️ Backend
+- Node.js
+- Express.js
+- Async API Handling
+- Bulk Data Processing
+
+### 🗄️ Database
+- PostgreSQL
+- PostGIS
+- Spatial Indexing (GIST)
+- Query Optimization
+- Large Dataset Handling
+
+### 🌍 GIS & Mapping
+- GeoServer
+- GeoJSON
+- WMS / WFS
+- Spatial Queries (ST_Intersects, ST_Contains)
+- Line & Polygon Rendering Optimization
+
+---
+
+## 🔥 What I Work On
+
+- Large-scale GIS data rendering optimization
+- Electrical line connectivity logic
+- Spatial data filtering & performance tuning
+- Database indexing strategies
+- GeoServer integration with React
+- Real-time data visualization
+
+---
+
+## 📈 Current Focus
+
+- Improving spatial performance for large datasets
+- Advanced PostGIS queries
+- Clean architecture for scalable GIS systems
+- Optimizing Leaflet rendering
+
+---
+
+## 💡 Strengths
+
+- Strong problem-solving mindset
+- Clean & optimized backend logic
+- Handling complex spatial datasets
+- Debugging connectivity & geometry issues
+- Performance-first development approach
+
+---
+
+## 📫 Connect With Me
+
+- 💼 LinkedIn: (Add your LinkedIn URL)
+- 📧 Email: (Add your email)
+
+---
+
+⭐ “Building scalable GIS systems with performance and precision.”
